@@ -1,0 +1,238 @@
+/* 회원가입 화면 — 그레이톤·라운드 입력·체크박스 구역 */
+.signup-page {
+  min-height: 100vh;
+  padding: 2rem 1rem 3rem;
+  background: #f3f4f6;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.signup-card {
+  width: 100%;
+  max-width: 420px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 2rem 1.5rem 1.75rem;
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.06);
+}
+
+.signup-header {
+  text-align: center;
+  margin-bottom: 1.75rem;
+}
+
+.signup-title {
+  margin: 0 0 0.5rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111827;
+  letter-spacing: -0.02em;
+}
+
+.signup-subtitle {
+  margin: 0;
+  font-size: 0.875rem;
+  color: #6b7280;
+  line-height: 1.5;
+}
+
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* 입력 위 라벨 (label 요소 또는 .signup-label) */
+.signup-field label,
+.signup-label {
+  display: block;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 0.35rem;
+}
+
+.signup-field-terms .signup-label {
+  margin-bottom: 0.5rem;
+}
+
+.signup-input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  padding: 0 0.65rem 0 0.5rem;
+  background: #fff;
+  transition: border-color 0.15s ease;
+}
+
+.signup-input-wrap:focus-within {
+  border-color: #9ca3af;
+}
+
+.signup-input-icon {
+  width: 1.125rem;
+  height: 1.125rem;
+  color: #9ca3af;
+  flex-shrink: 0;
+}
+
+.signup-input-wrap input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  padding: 0.7rem 0;
+  font-size: 0.9375rem;
+  color: #111827;
+  background: transparent;
+}
+
+.signup-input-wrap input::placeholder {
+  color: #9ca3af;
+}
+
+.signup-eye-btn {
+  border: none;
+  background: none;
+  padding: 0.35rem;
+  cursor: pointer;
+  color: #9ca3af;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+}
+
+.signup-eye-btn:hover {
+  color: #4b5563;
+}
+
+.signup-eye-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.signup-hint {
+  margin: 0.35rem 0 0;
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+.signup-divider {
+  height: 1px;
+  background: #e5e7eb;
+  margin: 0.25rem 0;
+}
+
+/* 약관 체크 그룹 (라벨 아래에 배치) */
+.signup-terms-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.signup-check {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8125rem;
+  color: #374151;
+  cursor: pointer;
+}
+
+.signup-check input {
+  width: 1rem;
+  height: 1rem;
+  accent-color: #374151;
+}
+
+.signup-check-master {
+  font-weight: 600;
+  padding-bottom: 0.25rem;
+}
+
+.signup-check-sub {
+  padding-left: 1.5rem;
+  font-weight: 400;
+}
+
+.signup-check-only {
+  padding-left: 1.5rem;
+}
+
+.signup-check-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding-left: 0;
+}
+
+.signup-check-row .signup-check-sub {
+  padding-left: 1.5rem;
+  flex: 1;
+  min-width: 0;
+}
+
+.signup-view-link {
+  border: none;
+  background: none;
+  font-size: 0.8125rem;
+  color: #6b7280;
+  text-decoration: underline;
+  cursor: pointer;
+  padding: 0.25rem 0;
+  flex-shrink: 0;
+}
+
+.signup-view-link:hover {
+  color: #111827;
+}
+
+.signup-error {
+  margin: 0;
+  font-size: 0.8125rem;
+  color: #b91c1c;
+}
+
+.signup-submit {
+  margin-top: 0.25rem;
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  padding: 0.9rem 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  background: #374151;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.signup-submit:hover:not(:disabled) {
+  background: #1f2937;
+}
+
+.signup-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.signup-footer {
+  text-align: center;
+  margin: 0.75rem 0 0;
+  font-size: 0.8125rem;
+}
+
+.signup-back-link {
+  color: #6b7280;
+  text-decoration: none;
+}
+
+.signup-back-link:hover {
+  color: #111827;
+  text-decoration: underline;
+}

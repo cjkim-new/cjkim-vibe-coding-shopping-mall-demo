@@ -1,0 +1,278 @@
+.stp-page {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 0 1rem 3rem;
+}
+
+/* ── Header ── */
+.stp-header {
+  text-align: center;
+  padding: 1rem 0;
+  border-bottom: 1px solid #e5e7eb;
+  margin-bottom: 1.5rem;
+}
+
+.stp-header h1 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0;
+  color: #111;
+}
+
+/* ── Messages ── */
+.stp-msg {
+  text-align: center;
+  color: #6b7280;
+  padding: 2rem 0;
+  font-size: 0.9rem;
+}
+
+.stp-msg--error {
+  color: #b91c1c;
+}
+
+.stp-lookup-hint {
+  margin: 0 0 1rem;
+  padding: 0.75rem 1rem;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: #92400e;
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  border-radius: 10px;
+}
+
+/* ── Summary ── */
+.stp-summary {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.stp-summary-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  margin: 0;
+  color: #111;
+}
+
+/* ── Order card ── */
+.stp-order-card {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.stp-order-thumb-wrap {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+}
+
+.stp-order-thumb {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 8px;
+  background: #e5e7eb;
+}
+
+.stp-order-thumb--empty {
+  background: #e5e7eb;
+  border-radius: 8px;
+}
+
+.stp-order-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.stp-order-info strong {
+  font-size: 0.9rem;
+  color: #111;
+}
+
+.stp-order-info span {
+  font-size: 0.78rem;
+  color: #6b7280;
+}
+
+.stp-order-chevron {
+  font-size: 1.2rem;
+  color: #9ca3af;
+  flex-shrink: 0;
+}
+
+/* ── Timeline card ── */
+.stp-timeline-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1.3rem 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.stp-no-history {
+  text-align: center;
+  color: #6b7280;
+  font-size: 0.88rem;
+  margin: 0;
+  padding: 1rem 0;
+}
+
+.stp-timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  position: relative;
+}
+
+.stp-timeline-item {
+  display: flex;
+  gap: 0.9rem;
+  padding-bottom: 1.2rem;
+  position: relative;
+}
+
+.stp-timeline-item:last-child {
+  padding-bottom: 0;
+}
+
+.stp-timeline-item::before {
+  content: '';
+  position: absolute;
+  left: 7px;
+  top: 18px;
+  bottom: 0;
+  width: 2px;
+  background: #e5e7eb;
+}
+
+.stp-timeline-item:last-child::before {
+  display: none;
+}
+
+.stp-timeline-dot {
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #d1d5db;
+  margin-top: 2px;
+  z-index: 1;
+}
+
+.stp-timeline-item--active .stp-timeline-dot {
+  background: #22c55e;
+}
+
+.stp-timeline-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  flex: 1;
+  min-width: 0;
+}
+
+.stp-timeline-location {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #111;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.stp-timeline-badge {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #059669;
+  background: #d1fae5;
+  padding: 0.1rem 0.45rem;
+  border-radius: 4px;
+}
+
+.stp-timeline-meta {
+  font-size: 0.78rem;
+  color: #6b7280;
+}
+
+.stp-toggle-btn {
+  display: block;
+  width: 100%;
+  padding: 0.6rem 0;
+  margin-top: 0.5rem;
+  border: none;
+  background: none;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #6b7280;
+  cursor: pointer;
+  text-align: center;
+}
+
+.stp-toggle-btn:hover {
+  color: #111;
+}
+
+/* ── Carrier card ── */
+.stp-carrier-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 0.8rem 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.stp-carrier-info {
+  font-size: 0.88rem;
+  color: #374151;
+  font-weight: 500;
+}
+
+.stp-copy-btn {
+  padding: 0.35rem 0.7rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #374151;
+  cursor: pointer;
+}
+
+.stp-copy-btn:hover {
+  background: #f3f4f6;
+}
+
+/* ── Bottom ── */
+.stp-bottom {
+  margin-top: 1rem;
+}
+
+.stp-back-btn {
+  display: block;
+  width: 100%;
+  padding: 0.85rem 0;
+  border: 2px solid #22c55e;
+  border-radius: 10px;
+  background: #fff;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #111;
+  cursor: pointer;
+  text-align: center;
+}
+
+.stp-back-btn:hover {
+  background: #f0fdf4;
+}

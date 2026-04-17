@@ -1,0 +1,6 @@
+{
+  "watch": ["index.js", "routes", "controllers", "models", "middleware"],
+  "ext": "js,json",
+  "ignore": ["node_modules/**", ".git/**"],
+  "exec": "node index.js"
+}

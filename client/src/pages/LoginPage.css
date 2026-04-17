@@ -1,0 +1,288 @@
+/* 로그인 화면 — 회원가입과 동일한 그레이톤 카드 + 소셜 버튼 */
+.login-page {
+  min-height: 100vh;
+  padding: 2rem 1rem 3rem;
+  background: #f3f4f6;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* 이미 로그인된 경우 메인으로 보내기 전 잠깐 표시 */
+.login-page--gate {
+  align-items: center;
+}
+
+.login-gate-text {
+  margin: 0;
+  font-size: 0.9375rem;
+  color: #6b7280;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 2rem 1.5rem 1.75rem;
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.06);
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: 1.75rem;
+}
+
+.login-title {
+  margin: 0 0 0.5rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111827;
+  letter-spacing: -0.02em;
+}
+
+.login-subtitle {
+  margin: 0;
+  font-size: 0.875rem;
+  color: #6b7280;
+  line-height: 1.5;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.login-field label {
+  display: block;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 0.35rem;
+}
+
+.login-input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  padding: 0 0.65rem 0 0.5rem;
+  background: #fff;
+  transition: border-color 0.15s ease;
+}
+
+.login-input-wrap:focus-within {
+  border-color: #9ca3af;
+}
+
+.login-input-icon {
+  width: 1.125rem;
+  height: 1.125rem;
+  color: #9ca3af;
+  flex-shrink: 0;
+}
+
+.login-input-wrap input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  padding: 0.7rem 0;
+  font-size: 0.9375rem;
+  color: #111827;
+  background: transparent;
+}
+
+.login-input-wrap input::placeholder {
+  color: #9ca3af;
+}
+
+.login-eye-btn {
+  border: none;
+  background: none;
+  padding: 0.35rem;
+  cursor: pointer;
+  color: #9ca3af;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+}
+
+.login-eye-btn:hover {
+  color: #4b5563;
+}
+
+.login-eye-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.login-options {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: -0.15rem;
+}
+
+.login-remember {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.8125rem;
+  color: #374151;
+  cursor: pointer;
+}
+
+.login-remember input {
+  width: 1rem;
+  height: 1rem;
+  accent-color: #111827;
+}
+
+.login-link-btn {
+  border: none;
+  background: none;
+  padding: 0;
+  font-size: 0.8125rem;
+  color: #6b7280;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.login-link-btn:hover {
+  color: #111827;
+}
+
+/* 토큰 저장 위치 안내 */
+.login-storage-hint {
+  margin: -0.35rem 0 0;
+  font-size: 0.6875rem;
+  line-height: 1.45;
+  color: #9ca3af;
+}
+
+.login-error {
+  margin: 0;
+  font-size: 0.8125rem;
+  color: #b91c1c;
+}
+
+.login-submit {
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  padding: 0.9rem 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  background: #111827;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.login-submit:hover:not(:disabled) {
+  background: #000;
+}
+
+.login-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.login-divider-or {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 1.35rem 0 1.1rem;
+}
+
+.login-divider-line {
+  flex: 1;
+  height: 1px;
+  background: #e5e7eb;
+}
+
+.login-divider-text {
+  font-size: 0.75rem;
+  color: #9ca3af;
+  flex-shrink: 0;
+}
+
+.login-social {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.login-social-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 0.75rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.login-social-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  flex-shrink: 0;
+}
+
+.login-social-icon--fb {
+  width: 1.125rem;
+  height: 1.125rem;
+}
+
+.login-social-icon--apple {
+  width: 1.125rem;
+  height: 1.125rem;
+  color: #fff;
+}
+
+.login-social-btn--outline {
+  border: 1px solid #d1d5db;
+  background: #fff;
+  color: #374151;
+}
+
+.login-social-btn--outline:hover {
+  background: #f9fafb;
+  border-color: #9ca3af;
+}
+
+.login-social-btn--apple {
+  border: none;
+  background: #111827;
+  color: #fff;
+}
+
+.login-social-btn--apple:hover {
+  background: #000;
+}
+
+.login-footer {
+  text-align: center;
+  margin: 1.5rem 0 0;
+  font-size: 0.8125rem;
+  color: #6b7280;
+}
+
+.login-footer-link {
+  color: #111827;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.login-footer-link:hover {
+  text-decoration: underline;
+}

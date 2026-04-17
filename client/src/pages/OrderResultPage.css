@@ -1,0 +1,401 @@
+.order-result-page {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 0 1rem 3rem;
+}
+
+/* ── Header bar ── */
+.orp-header {
+  text-align: center;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  padding: 0.9rem 0;
+  border-bottom: 1px solid #e5e7eb;
+  margin-bottom: 2rem;
+  color: #111;
+}
+
+/* ── Hero / Icon ── */
+.orp-hero {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.orp-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.2rem;
+}
+
+.orp-icon svg {
+  width: 32px;
+  height: 32px;
+}
+
+.orp-icon--success {
+  background: #d1fae5;
+  color: #059669;
+}
+
+.orp-icon--fail {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.orp-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem;
+  color: #111;
+}
+
+.orp-title--fail {
+  color: #dc2626;
+}
+
+.orp-subtitle {
+  margin: 0;
+  font-size: 0.92rem;
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+.orp-error-detail {
+  margin-top: 0.8rem;
+  padding: 0.7rem 1rem;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+  color: #b91c1c;
+  font-size: 0.85rem;
+  display: inline-block;
+  max-width: 100%;
+  word-break: break-word;
+}
+
+/* ── Card ── */
+.orp-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.orp-card-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin: 0 0 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: #111;
+}
+
+.orp-card-icon {
+  font-size: 1.1rem;
+}
+
+/* ── Order info row ── */
+.orp-info-row {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 1.2rem;
+}
+
+.orp-info-row > div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.orp-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.orp-value {
+  font-size: 0.9rem;
+  color: #111;
+}
+
+/* ── Items list ── */
+.orp-section-label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #374151;
+  margin: 0 0 0.6rem;
+}
+
+.orp-items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.orp-item {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.orp-item:last-child {
+  border-bottom: none;
+}
+
+.orp-item-thumb-wrap {
+  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+}
+
+.orp-item-thumb {
+  width: 52px;
+  height: 52px;
+  object-fit: cover;
+  border-radius: 8px;
+  background: #f3f4f6;
+}
+
+.orp-item-thumb--empty {
+  background: #e5e7eb;
+  border-radius: 8px;
+}
+
+.orp-item-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.orp-item-info strong {
+  font-size: 0.9rem;
+  color: #111;
+}
+
+.orp-item-info small {
+  font-size: 0.78rem;
+  color: #6b7280;
+}
+
+.orp-item-price {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: #111;
+  white-space: nowrap;
+}
+
+/* ── Total row ── */
+.orp-total-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 1rem;
+  margin-top: 0.5rem;
+  border-top: 1px solid #e5e7eb;
+  font-size: 1rem;
+}
+
+.orp-total-row strong {
+  font-size: 1.15rem;
+}
+
+/* ── Delivery info ── */
+.orp-delivery-estimate {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 10px;
+  padding: 0.9rem 1rem;
+  margin-bottom: 1rem;
+}
+
+.orp-delivery-icon {
+  font-size: 1.3rem;
+  flex-shrink: 0;
+}
+
+.orp-delivery-estimate div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.orp-delivery-estimate strong {
+  font-size: 0.85rem;
+  color: #1e40af;
+}
+
+.orp-delivery-estimate span {
+  font-size: 0.85rem;
+  color: #1e40af;
+}
+
+.orp-address-block {
+  margin-top: 0.5rem;
+}
+
+.orp-address-block h4 {
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin: 0 0 0.3rem;
+  color: #374151;
+}
+
+.orp-address-block p {
+  margin: 0;
+  font-size: 0.88rem;
+  color: #374151;
+  line-height: 1.5;
+}
+
+/* ── Steps ── */
+.orp-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.orp-steps li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+}
+
+.orp-step-num {
+  flex-shrink: 0;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #eff6ff;
+  color: #2563eb;
+  font-size: 0.8rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 0.15rem;
+}
+
+.orp-steps li div strong {
+  font-size: 0.88rem;
+  color: #111;
+  display: block;
+  margin-bottom: 0.1rem;
+}
+
+.orp-steps li div p {
+  margin: 0;
+  font-size: 0.82rem;
+  color: #6b7280;
+  line-height: 1.4;
+}
+
+/* ── Actions ── */
+.orp-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin-top: 1.5rem;
+}
+
+.orp-btn {
+  display: block;
+  width: 100%;
+  padding: 0.85rem 0;
+  border: none;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: center;
+}
+
+.orp-btn--primary {
+  background: #111;
+  color: #fff;
+}
+
+.orp-btn--primary:hover {
+  background: #333;
+}
+
+.orp-btn--secondary {
+  background: transparent;
+  color: #374151;
+}
+
+.orp-btn--secondary:hover {
+  text-decoration: underline;
+}
+
+/* ── Footer ── */
+.orp-footer {
+  margin-top: 2rem;
+  padding: 1.3rem 1.5rem;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+.orp-footer h3 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin: 0 0 0.8rem;
+  color: #111;
+}
+
+.orp-footer-contacts {
+  display: flex;
+  gap: 2rem;
+}
+
+.orp-footer-contacts > div {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.orp-footer-icon {
+  font-size: 1.1rem;
+  margin-top: 0.1rem;
+}
+
+.orp-footer-contacts strong {
+  display: block;
+  font-size: 0.82rem;
+  color: #374151;
+}
+
+.orp-footer-contacts span {
+  font-size: 0.82rem;
+  color: #6b7280;
+}
+
+/* ── Responsive ── */
+@media (max-width: 600px) {
+  .orp-info-row {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+  .orp-footer-contacts {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}

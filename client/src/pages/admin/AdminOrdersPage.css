@@ -1,0 +1,438 @@
+.admin-orders-page {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 1.5rem 3rem;
+}
+
+/* ── Header ── */
+.aop-header {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 1rem 0;
+}
+
+.aop-header h1 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.aop-back {
+  background: none;
+  border: none;
+  font-size: 1.3rem;
+  cursor: pointer;
+  padding: 0.3rem 0.5rem;
+  color: #374151;
+  border-radius: 6px;
+}
+
+.aop-back:hover {
+  background: #f3f4f6;
+}
+
+/* ── Toolbar ── */
+.aop-toolbar {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-bottom: 1rem;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1rem 1.2rem;
+}
+
+.aop-toolbar-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.aop-toolbar-row + .aop-toolbar-row {
+  margin-top: 0.7rem;
+  padding-top: 0.7rem;
+  border-top: 1px solid #e5e7eb;
+}
+
+.aop-search-wrap {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #fff;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 0.5rem 0.8rem;
+}
+
+.aop-search-icon {
+  font-size: 0.9rem;
+  color: #9ca3af;
+}
+
+.aop-search {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 0.88rem;
+  background: transparent;
+}
+
+.aop-search::placeholder {
+  color: #9ca3af;
+}
+
+.aop-search-btn {
+  padding: 0.5rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #374151;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.aop-search-btn:hover {
+  background: #f3f4f6;
+}
+
+/* ── Date presets + range ── */
+.aop-date-presets {
+  display: flex;
+  gap: 0;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.aop-preset-btn {
+  padding: 0.45rem 0.75rem;
+  border: none;
+  border-right: 1px solid #d1d5db;
+  background: #fff;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #374151;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.aop-preset-btn:last-child {
+  border-right: none;
+}
+
+.aop-preset-btn:hover {
+  background: #f3f4f6;
+}
+
+.aop-preset-btn--active {
+  background: #2563eb;
+  color: #fff;
+}
+
+.aop-preset-btn--active:hover {
+  background: #1d4ed8;
+}
+
+.aop-date-range {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex: 1;
+  min-width: 0;
+}
+
+.aop-date-input {
+  padding: 0.4rem 0.6rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-family: inherit;
+  background: #fff;
+  outline: none;
+  color: #111;
+  flex: 1;
+  min-width: 120px;
+}
+
+.aop-date-input:focus {
+  border-color: #2563eb;
+}
+
+.aop-date-sep {
+  font-size: 0.9rem;
+  color: #9ca3af;
+  flex-shrink: 0;
+}
+
+/* ── Tabs ── */
+.aop-tabs {
+  display: flex;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  overflow-x: auto;
+  margin-bottom: 1.2rem;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.aop-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.aop-tab {
+  flex: 1 0 auto;
+  min-width: 0;
+  padding: 0.6rem 0.6rem;
+  border: none;
+  background: #fff;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #6b7280;
+  cursor: pointer;
+  transition: all 0.15s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.15rem;
+  white-space: nowrap;
+}
+
+.aop-tab + .aop-tab {
+  border-left: 1px solid #e5e7eb;
+}
+
+.aop-tab--active {
+  background: #f3f4f6;
+  color: #111;
+  font-weight: 700;
+}
+
+.aop-tab:hover:not(.aop-tab--active) {
+  background: #f9fafb;
+}
+
+.aop-tab-count {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: inherit;
+}
+
+/* ── Messages ── */
+.aop-msg {
+  text-align: center;
+  color: #6b7280;
+  padding: 2rem 0;
+  font-size: 0.9rem;
+}
+
+.aop-msg--error {
+  color: #b91c1c;
+}
+
+/* ── Card list ── */
+.aop-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.aop-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1.3rem 1.4rem;
+}
+
+/* ── Card head ── */
+.aop-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+  gap: 1rem;
+}
+
+.aop-card-head-left {
+  flex: 1;
+}
+
+.aop-order-number {
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0 0 0.2rem;
+  color: #111;
+}
+
+.aop-order-sub {
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+.aop-card-head-right {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  flex-shrink: 0;
+}
+
+.aop-card-total {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #111;
+}
+
+.aop-detail-btn {
+  padding: 0.35rem 0.7rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 0.78rem;
+  color: #374151;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.aop-detail-btn:hover {
+  background: #f3f4f6;
+}
+
+/* ── Badge ── */
+.aop-badge {
+  display: inline-block;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.aop-badge--confirmed {
+  background: #eff6ff;
+  color: #1e40af;
+}
+
+.aop-badge--processing {
+  background: #fef9c3;
+  color: #92400e;
+}
+
+.aop-badge--ship-start {
+  background: #e0e7ff;
+  color: #3730a3;
+}
+
+.aop-badge--shipping {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.aop-badge--delivered {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.aop-badge--cancelled {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+/* ── Card body — 3-col info ── */
+.aop-card-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.5fr;
+  gap: 1rem;
+  padding: 0.8rem 0;
+  border-top: 1px solid #f3f4f6;
+}
+
+.aop-info-col {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.aop-info-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #6b7280;
+}
+
+.aop-info-value {
+  font-size: 0.85rem;
+  color: #111;
+  word-break: break-all;
+}
+
+/* ── Card actions ── */
+.aop-card-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.6rem;
+  padding-top: 0.8rem;
+  border-top: 1px solid #f3f4f6;
+}
+
+.aop-action-btn {
+  padding: 0.45rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: #374151;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.aop-action-btn:hover {
+  background: #f3f4f6;
+}
+
+.aop-status-select {
+  padding: 0.45rem 0.7rem;
+  border: 1px solid #2563eb;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #fff;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  outline: none;
+  appearance: auto;
+}
+
+.aop-status-select:hover {
+  background: #1d4ed8;
+}
+
+.aop-status-select:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.aop-action-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ── Responsive ── */
+@media (max-width: 700px) {
+  .aop-card-body {
+    grid-template-columns: 1fr;
+    gap: 0.6rem;
+  }
+  .aop-card-head {
+    flex-direction: column;
+  }
+  .aop-card-head-right {
+    flex-wrap: wrap;
+  }
+}
